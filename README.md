@@ -34,7 +34,7 @@ A task orchestration framework designed to treat AI agents as managed workers. I
 #### [Siivous](https://github.com/valkohelmi/siivous)
 *B2B Service Marketplace.*  
 A high-integrity platform for service tendering, featuring secure bid management and automated matching logic.
-`FastAPI` `TypeScript` `PostgreSQL`
+`FastAPI` `PostgreSQL`
 
 #### [UrbanFrame](https://github.com/perttu/urbanframe)
 *Photography Architecture Showcase.*  
@@ -45,7 +45,7 @@ An art-forward community platform demonstrating optimized responsive image deliv
 
 ### 🛠️ Tech Stack
 
-- **Languages:** Go, Python, SQL, TypeScript, Bash, Java, PHP
+- **Languages:** Go, Python, SQL, Bash, PHP
 - **Cloud & Infra:** AWS, Google Cloud (Vertex AI), Azure, Kubernetes, Docker, Terraform
 - **Observability & DB:** Grafana, Prometheus, ELK, PostgreSQL, MongoDB, MySQL, Redis, SQLite
 
