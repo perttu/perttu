@@ -1,40 +1,57 @@
-# Hi, I'm Perttu 👋
+# Perttu Isotalo 👋
 
-**Senior Software Engineer | AI Orchestration & Distributed Systems Architect**
+**Principal AI Systems & Platform Engineer**  
+*Agentic AI | Platforms & Observability | Data & NLP | Production Systems*
 
-I specialize in building high-performance, deterministic systems that bridge the gap between AI reasoning and production-grade software engineering. I am the creator and lead maintainer of **OpenExec**, the AI Operating System.
+Senior hands-on consultant with 20+ years of experience building and operating large-scale digital platforms. I specialize in designing and implementing AI systems as production software—observable, deterministic, and tightly integrated into business flows.
 
 ---
 
-### 🚀 Featured Projects
+### 🚀 Career Highlights
+
+- **Scale:** Architected platforms handling **1.3B+ weekly impressions** with 99.98% uptime, while reducing cost-per-impression by ~95%.
+- **Automation:** Reduced manual business processes from **20 minutes to 7 seconds** using deterministic AI orchestration and low-latency pipelines.
+- **Observability:** Built ISO 27001-compliant observability stacks (Grafana, Prometheus, Loki, Tempo) for distributed data systems.
+- **Innovation:** Creator of **OpenExec**, a framework for translating business intent into reliable technical execution.
+
+---
+
+### 🛠️ Core Competencies
+
+- **Agentic AI & ML:** Design of autonomous/deterministic workflows, ML API development (Python, Vertex AI), and tool-driven orchestration.
+- **Platforms & MLOps:** Kubernetes (multi-tenant), Infrastructure as Code (Terraform), and secure CI/CD for AI systems.
+- **Data & NLP:** NLP pipelines for document classification, metadata extraction, and unstructured data enrichment.
+
+---
+
+### 💻 Featured Projects
 
 #### [OpenExec](https://github.com/openexec/openexec)
-*The Deterministic AI Operating System.*
-A single-binary task orchestration framework that manages AI agents through structured pipelines, ensuring safe, validated, and PII-compliant code generation.
+*The Deterministic AI Operating System.*  
+A task orchestration framework designed to treat AI agents as managed workers. It embeds safety, observability, and PII-compliance directly into the architecture.
 `Go` `React` `SQLite` `AI Agents`
 
 #### [Siivous](https://github.com/valkohelmi/siivous)
-*Professional Service Marketplace.*
-A modern B2B platform for cleaning service tendering with secure provider-customer matching and automated bid management.
+*B2B Service Marketplace.*  
+A high-integrity platform for service tendering, featuring secure bid management and automated matching logic.
 `FastAPI` `TypeScript` `PostgreSQL`
 
 #### [UrbanFrame](https://github.com/perttu/urbanframe)
-*High-End Photography Showcase.*
-An art-forward community platform for street photographers, featuring advanced geospatial search and optimized responsive image delivery.
+*Photography Architecture Showcase.*  
+An art-forward community platform demonstrating optimized responsive image delivery and high-performance geospatial search.
 `React` `Tailwind` `MongoDB` `Python`
 
 ---
 
 ### 🛠️ Tech Stack
 
-- **Backend:** Go, Python (FastAPI/Django), Node.js
-- **Frontend:** TypeScript, React, Tailwind CSS, Framer Motion
-- **Data & Infra:** PostgreSQL, MongoDB, Redis, SQLite, Docker, AWS
-- **AI/ML:** LLM Orchestration, Agentic Workflows, MCP (Model Context Protocol)
+- **Languages:** Go, Python, SQL, TypeScript, Bash, Java, PHP
+- **Cloud & Infra:** AWS, Google Cloud (Vertex AI), Azure, Kubernetes, Docker, Terraform
+- **Observability & DB:** Grafana, Prometheus, ELK, PostgreSQL, MongoDB, MySQL, Redis, SQLite
 
 ---
 
-### 📊 Stats & Impact
+### 📊 Impact & Stats
 
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=perttu&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Perttu's GitHub Stats" height="180" />
@@ -43,11 +60,12 @@ An art-forward community platform for street photographers, featuring advanced g
 
 ---
 
-### 📫 Get in Touch
+### 📫 Connect
 
 - **GitHub:** [github.com/perttu](https://github.com/perttu)
 - **Website:** [openexec.io](https://openexec.io)
+- **Email:** [perttu.isotalo@gmail.com](mailto:perttu.isotalo@gmail.com)
 
 <p align="center">
-  <em>"Turning high-level intent into verified reality."</em>
+  <em>"Governance isn't a speed limit; it's the brakes that allow you to move at machine speed safely."</em>
 </p>
